@@ -1,0 +1,140 @@
+// Sample fleet data. Replace prices, names and specs with your real inventory.
+
+// Images live in src/assets/cars — must be imported (not referenced as a
+// plain string path) so the bundler can find and fingerprint them.
+import corollaAltisImg from "../assets/images/cars/corolla-altis.jpg";
+import civicXImg from "../assets/images/cars/civic-x.jpg";
+import cultusImg from "../assets/images/cars/cultus.jpg";
+import fortunerImg from "../assets/images/cars/fortuner.jpg";
+import pradoImg from "../assets/images/cars/prado.jpg";
+import landCruiserImg from "../assets/images/cars/land-cruiser.jpg";
+import mercedesEClassImg from "../assets/images/cars/mercedes-e-class.jpg";
+import hiaceImg from "../assets/images/cars/hiace.jpg";
+import revoImg from "../assets/images/cars/revo.jpg";
+
+export const categories = ["Economy", "Sedan", "SUV", "Luxury", "Van", "Business"];
+
+export const cars = [
+  {
+    id: "corolla-altis",
+    image: corollaAltisImg,
+    name: "Toyota Corolla Altis",
+    category: "Sedan",
+    price: 8500,
+    seats: 5,
+    transmission: "Automatic",
+    fuel: "Petrol",
+    ac: true,
+    color: "#1856DB",
+    tagline: "The dependable daily driver.",
+    featured: true,
+  },
+  {
+    id: "civic-x",
+    image: civicXImg,
+    name: "Honda Civic X",
+    category: "Sedan",
+    price: 7500,
+    seats: 4,
+    transmission: "Automatic",
+    fuel: "Petrol",
+    ac: true,
+    color: "#123F9E",
+    tagline: "Sharp handling, sharper looks.",
+    featured: true,
+  },
+  {
+    id: "cultus",
+    image: cultusImg,
+    name: "Suzuki Cultus",
+    category: "Economy",
+    price: 5500,
+    seats: 5,
+    transmission: "Manual",
+    fuel: "Petrol",
+    ac: false,
+    color: "#4C7CF0",
+    tagline: "Light, efficient, budget-friendly.",
+    featured: true,
+  },
+  {
+    id: "fortuner",
+    image: fortunerImg,
+    name: "Toyota Fortuner",
+    category: "SUV",
+    price: 22000,
+    seats: 7,
+    transmission: "Automatic",
+    fuel: "Diesel",
+    ac: true,
+    color: "#0B1F3A",
+    tagline: "Commands the road, and the airport curb.",
+    featured: true,
+  },
+  {
+    id: "prado",
+    image: pradoImg,
+    name: "Toyota Prado",
+    category: "SUV",
+    price: 28000,
+    seats: 7,
+    transmission: "Automatic",
+    fuel: "Diesel",
+    ac: true,
+    color: "#223354",
+    tagline: "Executive comfort, off-road ready.",
+  },
+  {
+    id: "land-cruiser",
+    image: landCruiserImg,
+    name: "Toyota Land Cruiser V8",
+    category: "Luxury",
+    price: 45000,
+    seats: 7,
+    transmission: "Automatic",
+    fuel: "Diesel",
+    ac: true,
+    color: "#D98F1E",
+    tagline: "The final word in presence.",
+    featured: true,
+  },
+  {
+    id: "mercedes-e-class",
+    image: mercedesEClassImg,
+    name: "Mercedes-Benz E-Class",
+    category: "Luxury",
+    price: 55000,
+    seats: 4,
+    transmission: "Automatic",
+    fuel: "Petrol",
+    ac: true,
+    color: "#0B1F3A",
+    tagline: "Arrive like it's already decided.",
+  },
+  {
+    id: "hiace",
+    image: hiaceImg,
+    name: "Toyota Hiace Grand Cabin",
+    category: "Van",
+    price: 18000,
+    seats: 13,
+    transmission: "Manual",
+    fuel: "Diesel",
+    ac: true,
+    color: "#1856DB",
+    tagline: "Groups, luggage, no compromises.",
+  },
+  {
+    id: "revo",
+    image: revoImg,
+    name: "Toyota Hilux Revo",
+    category: "Business",
+    price: 20000,
+    seats: 5,
+    transmission: "Automatic",
+    fuel: "Diesel",
+    ac: true,
+    color: "#5C6B84",
+    tagline: "Built for the job, styled for the boardroom.",
+  },
+];

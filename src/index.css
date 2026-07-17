@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0B1F3A;
+  --color-ink-soft: #223354;
+  --color-runway: #1856DB;
+  --color-runway-dark: #123F9E;
+  --color-runway-light: #4C7CF0;
+  --color-sky: #EAF1FF;
+  --color-cloud: #F7F9FD;
+  --color-gold: #F2A93B;
+  --color-gold-dark: #D98F1E;
+  --color-slate: #5C6B84;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Icon badge — circular outline icon used across feature rows */
+.icon-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-sky);
+  background: var(--color-cloud);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-runway);
+  font-size: 1.4rem;
+}
+
+/* Runway centerline divider — signature motif */
+.runway-line {
+  height: 3px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-gold) 0px,
+    var(--color-gold) 22px,
+    transparent 22px,
+    transparent 38px
+  );
+}
+
+.runway-line-v {
+  width: 3px;
+  background-image: repeating-linear-gradient(
+    180deg,
+    var(--color-gold) 0px,
+    var(--color-gold) 16px,
+    transparent 16px,
+    transparent 28px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+html {
+  scrollbar-width: none;      /* Firefox */
+  -ms-overflow-style: none;   /* IE and Edge */
+}
+
+html::-webkit-scrollbar {
+  display: none;               /* Chrome, Safari, Edge (Chromium) */
+}
